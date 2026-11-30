@@ -1,0 +1,224 @@
+{
+  "source": "https://wol.jw.org/fi/wol/d/r16/lp-fi/202026405",
+  "label": "HESEKIEL 1–2",
+  "items": [
+    {
+      "title": "Laulu 65 – Eteenpäin!",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "Alkurukous",
+      "min": 1,
+      "kind": "prayer",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "Alkusanat",
+      "min": 1,
+      "kind": "chair",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "1. Pysytkö taivaallisten vaunujen tahdissa?",
+      "min": 10,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "treasures",
+      "description": []
+    },
+    {
+      "title": "2. Hengellisiä helmiä",
+      "min": 10,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "treasures",
+      "description": []
+    },
+    {
+      "title": "3. Raamatun lukeminen",
+      "min": 4,
+      "kind": "student",
+      "ref": "th osio 2",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026405/4/0",
+      "section": "treasures",
+      "description": [
+        {
+          "text": "Hes 2:1–10",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/bc/r16/lp-fi/202026405/4/0"
+        },
+        {
+          "text": " (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "4. Keskustelujen aloittaminen",
+      "min": 3,
+      "kind": "pair",
+      "ref": "lmd oppijakso 3 kohta 3",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026405/5/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "OVELTA OVELLE -TYÖ. Tarjoa raamattukurssia. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "5. Raamattukurssien pitäminen",
+      "min": 5,
+      "kind": "pair",
+      "ref": "lmd oppijakso 11 kohta 5",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026405/6/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "Kannusta oppilasta, jonka perhe vastustaa tutkimista. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "6. Puhe",
+      "min": 4,
+      "kind": "student",
+      "ref": "th osio 6",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026405/8/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "lmd",
+          "bold": false,
+          "italic": true,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026405/7/0"
+        },
+        {
+          "text": " liite A kohta 22",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026405/7/0"
+        },
+        {
+          "text": ". Teema: Jumalan valtakunta tulee korvaamaan ihmisten hallitukset. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Laulu 63 – Me olemme rohkeat Jehovan todistajat!",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "7. Paikalliset tarpeet",
+      "min": 15,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "8. Seurakunnan raamatuntutkistelu",
+      "min": 30,
+      "kind": "study",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": [
+        {
+          "text": "wcg",
+          "bold": false,
+          "italic": true,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026405/10/0"
+        },
+        {
+          "text": " luku 19",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026405/10/0"
+        }
+      ]
+    },
+    {
+      "title": "Loppusanat ja ilmoitukset",
+      "min": 3,
+      "kind": "closing",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "Laulu 134 – Lapset ovat Jehovan lahja",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "Loppurukous",
+      "min": 1,
+      "kind": "prayer",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    }
+  ]
+}
