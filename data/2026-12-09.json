@@ -1,0 +1,236 @@
+{
+  "source": "https://wol.jw.org/fi/wol/d/r16/lp-fi/202026406",
+  "label": "HESEKIEL 3–4",
+  "items": [
+    {
+      "title": "Laulu 71 – Jehovan sotajoukko",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "Alkurukous",
+      "min": 1,
+      "kind": "prayer",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "Alkusanat",
+      "min": 1,
+      "kind": "chair",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "1. Miksi kentällä ei tarvitse pelätä?",
+      "min": 10,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "treasures",
+      "description": []
+    },
+    {
+      "title": "2. Hengellisiä helmiä",
+      "min": 10,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "treasures",
+      "description": []
+    },
+    {
+      "title": "3. Raamatun lukeminen",
+      "min": 4,
+      "kind": "student",
+      "ref": "th osio 2",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026406/5/0",
+      "section": "treasures",
+      "description": [
+        {
+          "text": "Hes 3:16–27",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/bc/r16/lp-fi/202026406/5/0"
+        },
+        {
+          "text": " (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "4. Keskustelujen aloittaminen",
+      "min": 3,
+      "kind": "pair",
+      "ref": "lmd oppijakso 1 kohta 5",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026406/7/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "OVELTA OVELLE -TYÖ. Kerro jokin ajatus Raamatusta esimerkiksi ",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": "Rakasta ihmisiä",
+          "bold": false,
+          "italic": true,
+          "url": ""
+        },
+        {
+          "text": " -kirjasen ",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": "liitteestä A",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026406/6/0"
+        },
+        {
+          "text": ". (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "5. Keskustelujen aloittaminen",
+      "min": 4,
+      "kind": "pair",
+      "ref": "lmd oppijakso 4 kohta 4",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026406/8/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "JULKINEN TODISTAMINEN. Henkilö on kuullut, että Jehovan todistajat ovat kultti. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "6. Raamattukurssien pitäminen",
+      "min": 5,
+      "kind": "pair",
+      "ref": "lmd oppijakso 12 kohta 4",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026406/9/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "Puhu oppilaan kanssa fyysisestä puhtaudesta. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Laulu 161 – On ilo tehdä tahtosi",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "7. Paikalliset tarpeet",
+      "min": 15,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "8. Seurakunnan raamatuntutkistelu",
+      "min": 30,
+      "kind": "study",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": [
+        {
+          "text": "wcg",
+          "bold": false,
+          "italic": true,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026406/11/0"
+        },
+        {
+          "text": " luku 20",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026406/11/0"
+        }
+      ]
+    },
+    {
+      "title": "Loppusanat ja ilmoitukset",
+      "min": 3,
+      "kind": "closing",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "Laulu 7 – Jehova on voimamme",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "Loppurukous",
+      "min": 1,
+      "kind": "prayer",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    }
+  ]
+}
