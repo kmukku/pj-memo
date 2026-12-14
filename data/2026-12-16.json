@@ -1,0 +1,219 @@
+{
+  "source": "https://wol.jw.org/fi/wol/d/r16/lp-fi/202026407",
+  "label": "HESEKIEL 5–6",
+  "items": [
+    {
+      "title": "Laulu 49 – Haluamme tehdä Jehovan sydämen iloiseksi",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "Alkurukous",
+      "min": 1,
+      "kind": "prayer",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "Alkusanat",
+      "min": 1,
+      "kind": "chair",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "1. Epäjumalanpalvelus tuottaa Jehovalle tuskaa",
+      "min": 10,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "treasures",
+      "description": []
+    },
+    {
+      "title": "2. Hengellisiä helmiä",
+      "min": 10,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "treasures",
+      "description": []
+    },
+    {
+      "title": "3. Raamatun lukeminen",
+      "min": 4,
+      "kind": "student",
+      "ref": "th osio 5",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026407/4/0",
+      "section": "treasures",
+      "description": [
+        {
+          "text": "Hes 6:1–10",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/bc/r16/lp-fi/202026407/5/0"
+        },
+        {
+          "text": " (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "4. Keskustelujen aloittaminen",
+      "min": 3,
+      "kind": "pair",
+      "ref": "lmd oppijakso 4 kohta 5",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026407/5/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "JULKINEN TODISTAMINEN. Henkilö haluaa väitellä. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "5. Uusintakäyntien tekeminen",
+      "min": 4,
+      "kind": "pair",
+      "ref": "lmd oppijakso 9 kohta 4",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026407/6/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "OVELTA OVELLE -TYÖ. Käytä lehteä, jonka aihe sopii edelliseen keskusteluunne. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "6. Mitä voisit sanoa?",
+      "min": 5,
+      "kind": "pair",
+      "ref": "lmd oppijakso 1 kohta 4b",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026407/7/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "Keskustelu. OVELTA OVELLE -TYÖ. Kertaa lyhyesti ",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ". Viittaa kuvaan ja kysy sitten yleisöltä:",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Laulu 153 – Jehova, anna rohkeutta",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "7. Miten suhtautua kansallismielisiin seremonioihin?",
+      "min": 15,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": [
+        {
+          "text": "Keskustelu.",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "8. Seurakunnan raamatuntutkistelu",
+      "min": 30,
+      "kind": "study",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": [
+        {
+          "text": "wcg",
+          "bold": false,
+          "italic": true,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026407/9/0"
+        },
+        {
+          "text": " luku 21",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026407/9/0"
+        }
+      ]
+    },
+    {
+      "title": "Loppusanat ja ilmoitukset",
+      "min": 3,
+      "kind": "closing",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "Laulu 133 – Käytä nuoruus Jehovan palvelemiseen",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "Loppurukous",
+      "min": 1,
+      "kind": "prayer",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    }
+  ]
+}
