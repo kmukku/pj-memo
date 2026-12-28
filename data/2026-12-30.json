@@ -1,0 +1,231 @@
+{
+  "source": "https://wol.jw.org/fi/wol/d/r16/lp-fi/202026409",
+  "label": "HESEKIEL 9–10",
+  "items": [
+    {
+      "title": "Laulu 119 – Tarvitsemme vahvan uskon",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "Alkurukous",
+      "min": 1,
+      "kind": "prayer",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "Alkusanat",
+      "min": 1,
+      "kind": "chair",
+      "ref": "",
+      "url": "",
+      "section": "",
+      "description": []
+    },
+    {
+      "title": "1. Auta toisia säilymään elossa Harmageddonista",
+      "min": 10,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "treasures",
+      "description": []
+    },
+    {
+      "title": "2. Hengellisiä helmiä",
+      "min": 10,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "treasures",
+      "description": []
+    },
+    {
+      "title": "3. Raamatun lukeminen",
+      "min": 4,
+      "kind": "student",
+      "ref": "th osio 5",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026409/4/0",
+      "section": "treasures",
+      "description": [
+        {
+          "text": "Hes 9:1–11",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/bc/r16/lp-fi/202026409/4/0"
+        },
+        {
+          "text": " (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "4. Keskustelujen aloittaminen",
+      "min": 3,
+      "kind": "pair",
+      "ref": "lmd oppijakso 3 kohta 5",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026409/5/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "OVELTA OVELLE -TYÖ. Näytä jokin opettajan työkalupakkiin kuuluva video, ja jutelkaa siitä. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "5. Uusintakäyntien tekeminen",
+      "min": 4,
+      "kind": "pair",
+      "ref": "lmd oppijakso 9 kohta 5",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026409/6/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "OVELTA OVELLE -TYÖ. Käytä jotain ovenavaajan esittämään kysymykseen sopivaa videota, ja jutelkaa siitä. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "6. Uskonkäsitysten perusteleminen",
+      "min": 5,
+      "kind": "pair",
+      "ref": "th osio 2",
+      "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026409/8/0",
+      "section": "ministry",
+      "description": [
+        {
+          "text": "Näyte. Auta sukulaistasi ymmärtämään, miksi uskot luomiseen. Käytä jotain ",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": "Suunnittelun tulos?",
+          "bold": false,
+          "italic": true,
+          "url": "https://www.jw.org/finder?prefer=content&wtlocale=FI&pub=ijwwd"
+        },
+        {
+          "text": " -sarjan videota, ja jutelkaa siitä. (",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        },
+        {
+          "text": ")",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "Laulu 60 – Se merkitsee heille elämää",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "7. Voit pelastaa itsesi ja toisia",
+      "min": 15,
+      "kind": "normal",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": [
+        {
+          "text": "Keskustelu.",
+          "bold": false,
+          "italic": false,
+          "url": ""
+        }
+      ]
+    },
+    {
+      "title": "8. Seurakunnan raamatuntutkistelu",
+      "min": 30,
+      "kind": "study",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": [
+        {
+          "text": "wcg",
+          "bold": false,
+          "italic": true,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026409/10/0"
+        },
+        {
+          "text": " luku 23",
+          "bold": false,
+          "italic": false,
+          "url": "https://wol.jw.org/fi/wol/pc/r16/lp-fi/202026409/10/0"
+        }
+      ]
+    },
+    {
+      "title": "Loppusanat ja ilmoitukset",
+      "min": 3,
+      "kind": "closing",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "Laulu 135 – Jehova pyytää: ”Ole viisas, poikani”",
+      "min": 3,
+      "kind": "song",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    },
+    {
+      "title": "Loppurukous",
+      "min": 1,
+      "kind": "prayer",
+      "ref": "",
+      "url": "",
+      "section": "living",
+      "description": []
+    }
+  ]
+}
